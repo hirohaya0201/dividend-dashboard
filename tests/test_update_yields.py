@@ -154,8 +154,8 @@ class UpdaterTests(unittest.TestCase):
         self.assertEqual((root/'d1/index.html').read_text(), original)
         self.assertEqual(json.loads((root/'data/last_update.json').read_text())['updated'], [])
 
-    def test_all_37_reviewed_dividends_and_changed_period_guard(self):
-        self.assertEqual(len(ROWS), 37)
+    def test_all_stocks_have_reviewed_dividends_and_changed_period_guard(self):
+        self.assertEqual(set(ROWS), set(u.DIVIDEND_REVIEWS))
         for code, review in u.DIVIDEND_REVIEWS.items():
             self.assertEqual(u.calculation_dividend(code, review['reported_div'], review['period'])[0], review['calculation_div'])
             with self.assertRaises(ValueError):

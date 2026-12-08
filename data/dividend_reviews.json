@@ -368,5 +368,25 @@
   "reviewed_at": "2026-10-08",
   "note": "DOE4.3%を目安とする株主還元方針に基づく年間104円。記念・特別配当の明示なし。",
   "source": "https://www.nipponseika.co.jp/nfc/wp-content/uploads/2026/05/2026年3月期決算説明会資料_20260514.pdf"
+ },
+ "2359": {
+  "name": "コア",
+  "period": "2027/03",
+  "reported_div": 65,
+  "calculation_div": 65,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "中間15円・期末50円の年間65円。記念・特別配当の明示なし。",
+  "source": "https://tdnet-pdf.kabutan.jp/20261028/140120261028557576.pdf"
+ },
+ "9845": {
+  "name": "パーカーコーポレーション",
+  "period": "2027/03",
+  "reported_div": 53,
+  "calculation_div": 53,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "中間・期末各26.50円の年間53円。記念・特別配当の明示なし。",
+  "source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261104/20261104563801.pdf"
  }
 }

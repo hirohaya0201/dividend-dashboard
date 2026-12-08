@@ -627,5 +627,39 @@
   "quote_source": "Yahoo!ファイナンス",
   "price": 2445.0,
   "update_warning": ""
+ },
+ "2359": {
+  "div": 65,
+  "reported_div": 65,
+  "cap": 302.18,
+  "shares": 14834580,
+  "shares_at": "2026-12-08T15:30:00+09:00",
+  "div_source": "https://tdnet-pdf.kabutan.jp/20261028/140120261028557576.pdf",
+  "div_period": "2027/03",
+  "div_review_at": "2026-12-08",
+  "div_review_note": "中間15円・期末50円の年間65円。記念・特別配当の明示なし。",
+  "div_needs_review": false,
+  "asof": "2026-12-08",
+  "quote_at": "2026-12-08T15:30:00+09:00",
+  "quote_source": "Yahoo!ファイナンス",
+  "price": 2037,
+  "update_warning": ""
+ },
+ "9845": {
+  "div": 53,
+  "reported_div": 53,
+  "cap": 405.24,
+  "shares": 26801452,
+  "shares_at": "2026-12-08T15:30:00+09:00",
+  "div_source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261104/20261104563801.pdf",
+  "div_period": "2027/03",
+  "div_review_at": "2026-12-08",
+  "div_review_note": "中間・期末各26.50円の年間53円。記念・特別配当の明示なし。",
+  "div_needs_review": false,
+  "asof": "2026-12-08",
+  "quote_at": "2026-12-08T15:30:00+09:00",
+  "quote_source": "Yahoo!ファイナンス",
+  "price": 1512,
+  "update_warning": ""
  }
 }
