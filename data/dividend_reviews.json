@@ -388,5 +388,265 @@
   "reviewed_at": "2026-12-08",
   "note": "中間・期末各26.50円の年間53円。記念・特別配当の明示なし。",
   "source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261104/20261104563801.pdf"
+ },
+ "1414": {
+  "name": "ショーボンドホールディングス",
+  "period": "2027/06",
+  "reported_div": 46.5,
+  "calculation_div": 46.5,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "分割後の年間46.50円（中間21円、期末25.50円）。",
+  "source": "https://www.sho-bondhd.jp/ir/stock/dividend/"
+ },
+ "1951": {
+  "name": "エクシオグループ",
+  "period": "2027/03",
+  "reported_div": 80,
+  "calculation_div": 80,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www.exeo.co.jp/wp-content/uploads/2026/11/kessann202609.pdf"
+ },
+ "2124": {
+  "name": "JACリクルートメント",
+  "period": "2026/12",
+  "reported_div": 38,
+  "calculation_div": 38,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www2.jpx.co.jp/disc/21240/140120261113577805.pdf"
+ },
+ "2296": {
+  "name": "伊藤ハム米久ホールディングス",
+  "period": "2027/03",
+  "reported_div": 155,
+  "calculation_div": 155,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "前期の記念配当は当期予想に含まれない。普通配当155円を使用。",
+  "source": "https://fs2.magicalir.net/tdnet/2026/2296/20261102563032.pdf"
+ },
+ "2317": {
+  "name": "システナ",
+  "period": "2027/03",
+  "reported_div": 18,
+  "calculation_div": 18,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "2027年3月期は中間・期末各9円の年間18円。",
+  "source": "https://www2.jpx.co.jp/disc/23170/140120261028558260.pdf"
+ },
+ "2393": {
+  "name": "日本ケアサプライ",
+  "period": "2027/03",
+  "reported_div": 74,
+  "calculation_div": 74,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www.caresupply.co.jp/ir/upload_file/tdnrelease/2393_20261029559778_P01_.pdf"
+ },
+ "3834": {
+  "name": "朝日ネット",
+  "period": "2027/03",
+  "reported_div": 26,
+  "calculation_div": 26,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www2.jpx.co.jp/disc/38340/140120261105566367.pdf"
+ },
+ "4345": {
+  "name": "シーティーエス",
+  "period": "2027/03",
+  "reported_div": 30,
+  "calculation_div": 30,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www2.jpx.co.jp/disc/43450/140120261029558746.pdf"
+ },
+ "4719": {
+  "name": "アルファシステムズ",
+  "period": "2027/03",
+  "reported_div": 140,
+  "calculation_div": 140,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www.alpha.co.jp/al_common/uploads/2026/11/result_2027_Q2.pdf"
+ },
+ "4752": {
+  "name": "昭和システムエンジニアリング",
+  "period": "2027/03",
+  "reported_div": 61,
+  "calculation_div": 61,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "前期の記念配当5円は当期予想に含まれない。会社予想61円を使用。",
+  "source": "https://www.showa-sys-eng.co.jp/pdf/2026/kessantansin_202703_2Q.pdf"
+ },
+ "4832": {
+  "name": "JFEシステムズ",
+  "period": "2027/03",
+  "reported_div": 70,
+  "calculation_div": 70,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://fs2.magicalir.net/tdnet/2026/4832/20261026556380.pdf"
+ },
+ "5334": {
+  "name": "日本特殊陶業",
+  "period": "2027/03",
+  "reported_div": 119,
+  "calculation_div": 119,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "還元方針の変更による分割前換算238円を1対2の株式分割後の119円に換算。",
+  "source": "https://komori.app/company/5334/disclosure/20261029559620"
+ },
+ "5388": {
+  "name": "クニミネ工業",
+  "period": "2027/03",
+  "reported_div": 40,
+  "calculation_div": 40,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "年間配当の下限40円を定めた株主還元方針に基づく会社予想。",
+  "source": "https://www.kunimine.co.jp/ir/stock/dividend.html"
+ },
+ "6381": {
+  "name": "アネスト岩田",
+  "period": "2027/03",
+  "reported_div": 93,
+  "calculation_div": 88,
+  "excluded_div": 5,
+  "reviewed_at": "2026-12-08",
+  "note": "創業100周年記念配当5円（中間2円・期末3円）を除外し、普通配当88円を使用（93円−5円）。",
+  "source": "https://www2.jpx.co.jp/disc/63810/140120261110570996.pdf"
+ },
+ "6432": {
+  "name": "竹内製作所",
+  "period": "2027/02",
+  "reported_div": 245,
+  "calculation_div": 245,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "2026年10月の増配修正後の年間245円（中間110円、期末135円）。",
+  "source": "https://fs2.magicalir.net/tdnet/2026/6432/20261013549309.pdf"
+ },
+ "7292": {
+  "name": "村上開明堂",
+  "period": "2027/03",
+  "reported_div": 240,
+  "calculation_div": 240,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "中間・期末各120円の年間240円を使用。",
+  "source": "https://www2.jpx.co.jp/disc/72920/140120261111572584.pdf"
+ },
+ "7438": {
+  "name": "コンドーテック",
+  "period": "2027/03",
+  "reported_div": 58,
+  "calculation_div": 58,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "会社の配当予想は中間・期末各29円の年間58円。",
+  "source": "https://www2.jpx.co.jp/disc/74380/140120261029559219.pdf"
+ },
+ "8058": {
+  "name": "三菱商事",
+  "period": "2027/03",
+  "reported_div": 125,
+  "calculation_div": 125,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www2.jpx.co.jp/disc/80580/140120261102563183.pdf"
+ },
+ "8309": {
+  "name": "三井住友トラストグループ",
+  "period": "2027/03",
+  "reported_div": 51,
+  "calculation_div": 51,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "1対4の株式分割後に換算した年間51円を使用。",
+  "source": "https://www.smtg.jp/-/media/tg/news2/2026/261112-4.pdf"
+ },
+ "8593": {
+  "name": "三菱ＨＣキャピタル",
+  "period": "2027/03",
+  "reported_div": 51,
+  "calculation_div": 51,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261110571808.pdf"
+ },
+ "9069": {
+  "name": "センコーグループHD",
+  "period": "2027/03",
+  "reported_div": 60,
+  "calculation_div": 60,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "2026年12月の中間決算短信に基づく年間60円（中間・期末各30円）。",
+  "source": "https://fs2.magicalir.net/tdnet/2026/9069/20261204591779.pdf"
+ },
+ "9303": {
+  "name": "住友倉庫",
+  "period": "2027/03",
+  "reported_div": 103,
+  "calculation_div": 103,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "中間・期末各51.50円の年間103円を使用。",
+  "source": "https://www.sumitomo-soko.co.jp/ir/dividend.html"
+ },
+ "9368": {
+  "name": "キムラユニティー",
+  "period": "2027/03",
+  "reported_div": 38,
+  "calculation_div": 38,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "配当性向40％を目標とする株主還元方針に基づく年間38円。",
+  "source": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260427/20260424510355.pdf"
+ },
+ "9513": {
+  "name": "電源開発",
+  "period": "2027/03",
+  "reported_div": 105,
+  "calculation_div": 105,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "当期の会社予想を使用。記念・特別配当の明示なし。",
+  "source": "https://www2.jpx.co.jp/disc/95130/140120261029560126.pdf"
+ },
+ "9687": {
+  "name": "KSK",
+  "period": "2027/03",
+  "reported_div": 64,
+  "calculation_div": 64,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "分割前換算192円を1対3の株式分割後の64円に換算。",
+  "source": "https://tdnet-pdf.kabutan.jp/20261030/140120261030560588.pdf"
+ },
+ "9795": {
+  "name": "ステップ",
+  "period": "2027/09",
+  "reported_div": 94,
+  "calculation_div": 94,
+  "excluded_div": 0,
+  "reviewed_at": "2026-12-08",
+  "note": "中間・期末各47円の年間94円を使用。",
+  "source": "https://komori.app/company/9795/disclosure/20261028557780"
  }
 }

@@ -27,5 +27,12 @@
   "calculation_div": 140,
   "note": "2027年3月期の特別配当30円（中間15円・期末15円）を除外し、普通配当140円を使用（170円−30円＝140円）",
   "source": "https://data.swcms.net/file/corp-ms-ad-hd/dam/jcr:5b562e47-5418-4b70-81c8-44fccaba5ddb/140120260508519047.pdf"
+ },
+ "6381": {
+  "period": "2027/03",
+  "reported_div": 93,
+  "calculation_div": 88,
+  "note": "創業100周年記念配当5円（中間2円・期末3円）を除外し、普通配当88円を使用（93円−5円）。",
+  "source": "https://www2.jpx.co.jp/disc/63810/140120261110570996.pdf"
  }
 }
