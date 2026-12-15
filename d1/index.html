@@ -91,6 +91,7 @@ tbody tr.marked:hover,tbody tr.marked:nth-child(even):hover{background:#fbd9d4}
   <span class="mark-count" id="markCount">選択 0件</span>
   <button class="btn" id="onlyMarkedBtn" onclick="toggleOnlyMarked()">チェックのみ表示</button>
   <button class="btn" onclick="clearMarks()">一括解除</button>
+  <button class="btn" type="button" onclick="toggleHighlighted(this)">赤字の銘柄を非表示</button>
   <span class="sort-hint">ヘッダークリックでソート</span>
 </div>
 <div class="table-wrap">
@@ -203,6 +204,13 @@ const MARK_KEY='dividend-dashboard-d1-marked';
 let MARKED=new Set();
 try{MARKED=new Set(JSON.parse(localStorage.getItem(MARK_KEY)||'[]'));}catch(e){}
 let onlyMarked=false;
+let hideHighlighted=false;
+function toggleHighlighted(btn){
+  hideHighlighted=!hideHighlighted;
+  btn.classList.toggle('on',hideHighlighted);
+  btn.textContent=hideHighlighted?'赤字の銘柄を再表示':'赤字の銘柄を非表示';
+  render();
+}
 function saveMarks(){try{localStorage.setItem(MARK_KEY,JSON.stringify([...MARKED]));}catch(e){}}
 function updateMarkUI(){const el=document.getElementById('markCount');if(el)el.textContent=`選択 ${MARKED.size}件`;}
 function toggleMark(code,el){if(el.checked)MARKED.add(code);else MARKED.delete(code);saveMarks();
@@ -215,6 +223,7 @@ function setSort(col){if(sortCol===col)sortDir*=-1;else{sortCol=col;sortDir=-1;}
 function render(){
 const q=(document.getElementById('search').value||'').normalize('NFKC').toLowerCase();
 let data=RAW.filter(s=>!q||s.code.includes(q)||s.name.normalize('NFKC').toLowerCase().includes(q)||s.ind.includes(q));
+if(hideHighlighted)data=data.filter(s=>!s.highlight);
 if(onlyMarked)data=data.filter(s=>MARKED.has(s.code));
 data.sort((a,b)=>{if(sortCol==='mark'){const x=MARKED.has(a.code)?1:0,y=MARKED.has(b.code)?1:0;return sortDir*(x-y)||(a.code<b.code?-1:1);}let va=a[sortCol],vb=b[sortCol];if(['myr','name','code','ind'].includes(sortCol)){va=String(va);vb=String(vb);return sortDir*(va<vb?-1:va>vb?1:0);}va=va??-999;vb=vb??-999;return sortDir*(va-vb);});
 document.getElementById('countBadge').textContent=`${data.length}件`;
