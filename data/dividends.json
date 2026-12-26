@@ -12,9 +12,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 2341.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/9986.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3076": {
   "div": 140,
@@ -29,9 +29,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 3320.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/3076.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "8130": {
   "div": 155,
@@ -46,9 +46,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 3335.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/8130.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "2659": {
   "div": 110,
@@ -63,9 +63,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 3365.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/2659.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3333": {
   "div": 50,
@@ -80,9 +80,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1210.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/3333.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "4008": {
   "div": 70,
@@ -97,9 +97,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1450.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/4008.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "4097": {
   "div": 40,
@@ -114,9 +114,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1336.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/4097.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "4958": {
   "div": 100,
@@ -128,12 +128,12 @@
   "div_period": "2026/09",
   "div_review_at": "2026-10-08",
   "div_review_note": "DOE3%を目安とする配当方針に基づく年間100円。記念・特別配当の明示なし。",
-  "div_needs_review": true,
+  "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 3670.0,
-  "update_warning": "Dividend basis needs review: 4958 2027/09 forecast=130.0"
+  "update_warning": "https://finance.yahoo.co.jp/quote/4958.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3844": {
   "div": 52,
@@ -165,9 +165,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 5250.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/8725.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "6785": {
   "div": 112,
@@ -182,9 +182,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 3210.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/6785.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "7723": {
   "div": 120,
@@ -199,9 +199,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 2854.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/7723.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3231": {
   "div": 44,
@@ -216,9 +216,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 920.2,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/3231.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3003": {
   "div": 67,
@@ -230,12 +230,12 @@
   "div_period": "2026/12",
   "div_review_at": "2026-10-08",
   "div_review_note": "当期の会社配当予想に記念配当・特別配当、又は金額を特定できる一時的な追加還元の明示なし。会社予想を使用。",
-  "div_needs_review": true,
+  "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1982.5,
-  "update_warning": "Dividend basis needs review: 3003 2026/12 forecast=70.0"
+  "update_warning": "https://finance.yahoo.co.jp/quote/3003.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "2169": {
   "div": 74,
@@ -250,9 +250,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1717.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/2169.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "9757": {
   "div": 48,
@@ -267,9 +267,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1178.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/9757.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "9769": {
   "div": 127,
@@ -284,9 +284,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 2450.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/9769.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "4641": {
   "div": 36,
@@ -301,9 +301,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 912.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/4641.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3817": {
   "div": 220,
@@ -318,9 +318,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 5230.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/3817.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "3901": {
   "div": 58,
@@ -335,9 +335,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1489.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/3901.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "4674": {
   "div": 70,
@@ -352,9 +352,9 @@
   "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 1947.0,
-  "update_warning": ""
+  "update_warning": "https://finance.yahoo.co.jp/quote/4674.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "4746": {
   "div": 43.25,
@@ -366,12 +366,12 @@
   "div_period": "2026/12",
   "div_review_at": "2026-10-08",
   "div_review_note": "2026年12月期の有価証券売却による増配を除外し、増配前予想173円を4分割後に換算（173円÷4＝43.25円）。会社公表の普通配当区分ではなく増配前予想を使用",
-  "div_needs_review": true,
+  "div_needs_review": false,
   "asof": "2026-12-26",
   "quote_at": "2026-12-25T15:30:00+09:00",
-  "quote_source": "Yahoo!ファイナンス",
+  "quote_source": "Yahoo Finance chart API",
   "price": 2055.0,
-  "update_warning": "Dividend basis needs review: 4746 2026/12 forecast=145.62"
+  "update_warning": "https://finance.yahoo.co.jp/quote/4746.T: HTTP 500 Internal Server Error; diagnostics={} / 配当予想・株式数は前回確認値を使用"
  },
  "2003": {
   "div": 70,
