@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-30T00:45:49.166538+09:00",
+ "run_at": "2026-12-30T15:13:11.622786+09:00",
  "updated": [
   "1414",
   "1928",
@@ -69,6 +69,10 @@
  ],
  "failed": [],
  "errors": {},
- "dividend_needs_review": [],
+ "dividend_needs_review": [
+  "3003",
+  "4746",
+  "4958"
+ ],
  "history": "Retained verified ten completed fiscal years; not fetched on daily quote updates"
 }
